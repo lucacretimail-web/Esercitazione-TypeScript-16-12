@@ -1,0 +1,26 @@
+{
+  // Creato con «npx tsc --init» e ridotto a quello che serve qui; spiegazioni su https://aka.ms/tsconfig
+  "compilerOptions": {
+    // Cartelle: i sorgenti stanno in assets/ts, il JavaScript compilato finisce in assets/js con le stesse sottocartelle
+    "rootDir": "./assets/ts",
+    "outDir": "./assets/js",
+
+    // Moduli ES e sintassi moderna lasciati come sono: il codice gira nel browser, non in Node (--init propone «nodenext»)
+    "module": "esnext",
+    "target": "esnext",
+    "types": [],
+
+    // Controlli in più rispetto a strict: array[0] può essere undefined, una proprietà opzionale non accetta undefined esplicito
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    // Consigliate da --init
+    "strict": true,
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  },
+  "include": ["assets/ts"]
+}

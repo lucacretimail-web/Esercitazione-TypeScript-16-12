@@ -1,0 +1,9 @@
+{
+  "name": "esercitazione-typescript-16-12",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
